@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Simple memory",
+    "description": "Adds Hermes-style long-term memory: a memory tool (add / replace / remove by 4-character ID) edits USER.md and MEMORY.md in ~/.dsh/memories/, and each session gets a frozen memory snapshot in its prompt so mid-session writes appear only in new sessions. The directory, character budgets, and subagent snapshot and write policy can be edited from the plugin's detail page in Plugins; subagents are read-only by default. Disable other plugins that register a memory tool before enabling this one."
+  }
+}

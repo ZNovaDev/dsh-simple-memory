@@ -1,0 +1,64 @@
+{
+  "name": "dsh-simple-memory",
+  "version": "0.1.0",
+  "description": "Minimal Hermes-style long-term memory for DeepSeek Harness: USER.md / MEMORY.md, one memory tool, and session-scoped prompt snapshots with idle expiry.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "ZNovaDev",
+    "url": "https://github.com/ZNovaDev"
+  },
+  "homepage": "https://github.com/ZNovaDev/dsh-simple-memory#readme",
+  "bugs": {
+    "url": "https://github.com/ZNovaDev/dsh-simple-memory/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZNovaDev/dsh-simple-memory.git"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "memory",
+    "long-term-memory"
+  ],
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "docs"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "prepublishOnly": "node --test"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "^0.3.0-rc.4",
+    "@deepseek-ai/schemastery": "^3.20.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  }
+}

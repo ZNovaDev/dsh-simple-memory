@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-simple-memory
+      name: dsh-simple-memory
+      config: {}
