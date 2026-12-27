@@ -8,7 +8,7 @@
 
 ## 安装
 
-需要 DSH `0.3.0-rc.4`。启用前先停用其它注册同名 `memory` 工具的插件，避免工具冲突；本插件不会改动它们的文件或记忆数据。
+需要 DSH `>=0.3.0-rc.4 <1.0.0`。启用前先停用其它注册同名 `memory` 工具的插件，避免工具冲突；本插件不会改动它们的文件或记忆数据。
 
 - **从 npm 安装**：在 DSH 的插件（Plugins）页面添加并启用 `dsh-simple-memory`。发布后在包页面也能看到同一份说明。
 - **从源码试用**：克隆本仓库，在 DSH 插件页把项目目录作为本地插件（`link:`）加入当前 profile，启用后刷新插件页即可。
@@ -109,7 +109,7 @@
 
 ## 开发、本地挂载与测试
 
-面向 DSH `0.3.0-rc.4`（`engines.dsh: ^0.3.0-rc.4`）。Host 侧使用了 `@deepseek-ai/dsh-tools` 和 `@deepseek-ai/schemastery`，均声明在 `peerDependencies`，没有 `dependencies`，不需要构建步骤；Client 侧是手写的 `client.js`。
+支持 DSH `>=0.3.0-rc.4 <1.0.0`（`engines.dsh: >=0.3.0-rc.4 <1.0.0-0`）。Host 侧使用了 `@deepseek-ai/dsh-tools` 和 `@deepseek-ai/schemastery`，均声明在 `peerDependencies`，没有 `dependencies`，不需要构建步骤；Client 侧是手写的 `client.js`。
 
 1. 先停用其它注册 `memory` 工具的插件，否则同名工具会冲突。本插件不会改它们的文件。
 2. 单元测试：在本目录执行 `node --test`，只用 Node 内置模块，数据放在系统临时目录。
